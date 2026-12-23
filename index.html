@@ -3,154 +3,171 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Feliz Natal, Meu Amor! 🎄❤️</title>
+  <title>Nosso Primeiro Natal</title>
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    
-    body {
-      min-height: 100vh;
-      background: radial-gradient(circle at top, #7a0000, #2b0000);
-      color: #fff;
-      font-family: 'Montserrat', sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 40px 20px;
-    }
-
-    .container {
-      max-width: 700px;
-      width: 100%;
-      background: rgba(25, 0, 0, 0.65);
-      border: 2px solid #d4af37;
-      border-radius: 20px;
-      padding: 35px 25px;
-      text-align: center;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
-    }
-
-    h1 {
-      font-family: 'Great Vibes', cursive;
-      font-size: 3.5rem;
-      color: #ffd700;
-      text-shadow: 0 2px 10px rgba(255, 215, 0, 0.4);
-      margin-bottom: 10px;
-    }
-
-    .mensagem {
-      font-size: 1.05rem;
-      line-height: 1.7;
-      color: #f8e8c8;
-      margin-bottom: 30px;
-    }
-
-    /* Galeria de Fotos */
-    .galeria {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 15px;
-      margin-bottom: 30px;
-    }
-
-    .foto-card {
-      background: #fff;
-      padding: 10px 10px 25px 10px;
-      border-radius: 6px;
-      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
-      transition: transform 0.3s ease;
-    }
-
-    .foto-card:hover {
-      transform: scale(1.05) rotate(0deg) !important;
-    }
-
-    .foto-card:nth-child(odd) { transform: rotate(-2deg); }
-    .foto-card:nth-child(even) { transform: rotate(2deg); }
-
-    .foto-card img {
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-      border-radius: 4px;
-      display: block;
-    }
-
-    .legenda {
-      color: #333;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-top: 10px;
-    }
-
-    /* Botão e Surpresa */
-    button {
-      padding: 14px 30px;
-      font-size: 1rem;
-      font-weight: 600;
-      border: 2px solid #ffd700;
-      border-radius: 30px;
-      background: linear-gradient(45deg, #b8860b, #ffd700);
-      color: #2b0000;
-      cursor: pointer;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    button:hover {
-      transform: scale(1.05);
-      box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
-    }
-
-    #surpresa {
-      display: none;
-      margin-top: 25px;
-      padding: 15px;
-      background: rgba(212, 175, 55, 0.15);
-      border: 1px dashed #ffd700;
-      border-radius: 12px;
-      color: #ffd700;
-      font-weight: 600;
-      font-size: 1.1rem;
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body { background-color: #1a0000; color: #fff; font-family: 'Montserrat', sans-serif; overflow-x: hidden; }
+    .snowflake { position: fixed; top: -10px; color: rgba(255,255,255,0.8); user-select: none; pointer-events: none; z-index: 9999; animation: fall linear infinite; }
+    @keyframes fall { to { transform: translateY(105vh) rotate(360deg); } }
+    nav { position: fixed; top: 0; width: 100%; background: rgba(26,0,0,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(212,175,55,0.3); padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; }
+    .logo { font-family: 'Great Vibes', cursive; font-size: 1.8rem; color: #ffd700; }
+    .nav-links { display: flex; gap: 25px; }
+    .nav-links a { color: #f8e8c8; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    header { min-height: 100vh; background: radial-gradient(circle at center, #7a0000 0%, #2b0000 70%, #1a0000 100%); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 100px 20px 60px; border-bottom: 2px solid #d4af37; }
+    .tag-natal { border: 1px solid #ffd700; color: #ffd700; padding: 6px 20px; border-radius: 30px; font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+    header h1 { font-family: 'Great Vibes', cursive; font-size: 5rem; color: #ffd700; text-shadow: 0 4px 20px rgba(255,215,0,0.5); line-height: 1.1; margin-bottom: 20px; }
+    header p { max-width: 600px; font-size: 1.15rem; color: #f8e8c8; line-height: 1.7; margin-bottom: 35px; }
+    .btn-scroll { padding: 14px 32px; background: linear-gradient(45deg, #b8860b, #ffd700); color: #2b0000; text-decoration: none; font-weight: 700; border-radius: 30px; }
+    section { max-width: 1000px; margin: 0 auto; padding: 80px 20px; }
+    .section-title { text-align: center; margin-bottom: 45px; }
+    .section-title h2 { font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #ffd700; }
+    .section-title p { color: #d4af37; font-size: 0.95rem; }
+    .contador-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 700px; margin: 0 auto; }
+    .tempo-box { background: rgba(122,0,0,0.35); border: 1px solid #d4af37; border-radius: 15px; padding: 25px 10px; text-align: center; }
+    .tempo-box span { display: block; font-size: 2.5rem; font-weight: 700; color: #ffd700; }
+    .tempo-box small { color: #f8e8c8; text-transform: uppercase; font-size: 0.8rem; }
+    .marco-especial { max-width: 550px; margin: 30px auto 0; padding: 15px 25px; background: rgba(212,175,55,0.12); border: 1px solid rgba(255,215,0,0.4); border-radius: 30px; text-align: center; color: #f8e8c8; font-size: 0.95rem; }
+    .marco-especial strong { color: #ffd700; }
+    .momento { display: flex; align-items: center; gap: 40px; margin-bottom: 60px; background: rgba(255,255,255,0.03); border: 1px solid rgba(212,175,55,0.25); padding: 30px; border-radius: 20px; }
+    .momento:nth-child(even) { flex-direction: row-reverse; text-align: right; }
+    .foto-moldura { flex: 0 0 320px; background: #fff; padding: 12px 12px 25px; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.7); }
+    .momento:nth-child(odd) .foto-moldura { transform: rotate(-2deg); }
+    .momento:nth-child(even) .foto-moldura { transform: rotate(2deg); }
+    .foto-moldura img { width: 100%; height: 280px; object-fit: cover; border-radius: 4px; display: block; }
+    .momento-texto h3 { color: #ffd700; font-size: 1.6rem; margin-bottom: 15px; }
+    .momento-texto p { color: #f8e8c8; font-size: 1.1rem; line-height: 1.8; }
+    .presente-area { text-align: center; background: radial-gradient(circle, #5c0000, #1a0000); border-top: 2px solid #d4af37; padding: 80px 20px; }
+    button { padding: 18px 40px; font-size: 1.15rem; font-weight: 700; border: 2px solid #ffd700; border-radius: 40px; background: linear-gradient(45deg, #b8860b, #ffd700); color: #2b0000; cursor: pointer; }
+    #surpresa { display: none; max-width: 650px; margin: 35px auto 0; padding: 30px; background: rgba(212,175,55,0.15); border: 2px dashed #ffd700; border-radius: 18px; color: #ffd700; font-size: 1.25rem; line-height: 1.7; }
+    footer { text-align: center; padding: 25px; background: #110000; color: #a88a56; font-size: 0.85rem; }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      header h1 { font-size: 3.6rem; }
+      .contador-grid { grid-template-columns: repeat(2, 1fr); }
+      .momento, .momento:nth-child(even) { flex-direction: column; text-align: center; }
+      .foto-moldura { flex: none; width: 100%; max-width: 300px; }
     }
   </style>
 </head>
 <body>
+  <nav>
+    <div class="logo">Nosso Natal ❤️</div>
+    <div class="nav-links">
+      <a href="#inicio">Início</a>
+      <a href="#tempo">Nosso Tempo</a>
+      <a href="#historia">Nossos Momentos</a>
+      <a href="#presente">Surpresa</a>
+    </div>
+  </nav>
 
-  <div class="container">
+  <header id="inicio">
+    <div class="tag-natal">✨ Nosso Primeiro Natal Juntos ✨</div>
     <h1>Feliz Natal, Meu Amor!</h1>
-    <p class="mensagem">
-      Neste Natal, o meu maior presente já está aqui: poder compartilhar a vida, os sorrisos e os sonhos ao seu lado. Que o nosso amor brilhe cada vez mais! ❤️🎄
-    </p>
+    <p>Fiz esse cantinho só nosso para guardar alguns dos momentos mais incríveis que já vivemos desde o primeiro dia em que ficamos.</p>
+    <a href="#tempo" class="btn-scroll">Explorar nossa história ↓</a>
+  </header>
 
-    <!-- GALERIA DE FOTOS -->
-    <div class="galeria">
-      <div class="foto-card">
-        <img src="foto1.jpg" alt="Nossa foto 1">
-        <div class="legenda">Nosso melhor momento ✨</div>
-      </div>
+  <section id="tempo">
+    <div class="section-title">
+      <h2>Nossa História Começou Há</h2>
+      <p>Desde 04 de Abril de 2026 ❤️</p>
+    </div>
+    <div class="contador-grid">
+      <div class="tempo-box"><span id="dias">0</span><small>Dias</small></div>
+      <div class="tempo-box"><span id="horas">0</span><small>Horas</small></div>
+      <div class="tempo-box"><span id="minutos">0</span><small>Minutos</small></div>
+      <div class="tempo-box"><span id="segundos">0</span><small>Segundos</small></div>
+    </div>
+    <div class="marco-especial">
+      💍 E oficialmente namorando desde <strong>01 de Outubro de 2026</strong> 💍
+    </div>
+  </section>
 
-      <div class="foto-card">
-        <img src="foto2.jpg" alt="Nossa foto 2">
-        <div class="legenda">Sempre juntos ❤️</div>
-      </div>
-
-      <div class="foto-card">
-        <img src="foto3.jpg" alt="Nossa foto 3">
-        <div class="legenda">Meu lugar favorito 🎄</div>
+  <section id="historia">
+    <div class="section-title">
+      <h2>Nossos Momentos</h2>
+      <p>Cada foto guarda um pedacinho da minha felicidade</p>
+    </div>
+    <div class="momento">
+      <div class="foto-moldura"><img src="foto1.jpg" alt="Foto 1"></div>
+      <div class="momento-texto">
+        <h3>✨ 04 de Abril: Onde tudo começou</h3>
+        <p>"Desde o primeiro dia em que ficamos, todos os meus dias ganharam mais cor, mais sentido e muito mais amor."</p>
       </div>
     </div>
+    <div class="momento">
+      <div class="foto-moldura"><img src="foto2.jpg" alt="Foto 2"></div>
+      <div class="momento-texto">
+        <h3>❤️ Meu sorriso favorito</h3>
+        <p>"Não importa onde a gente esteja: se eu estiver ao seu lado vendo esse seu sorriso, eu já estou no meu lugar favorito do mundo."</p>
+      </div>
+    </div>
+    <div class="momento">
+      <div class="foto-moldura"><img src="foto3.jpg" alt="Foto 3"></div>
+      <div class="momento-texto">
+        <h3>🌟 Nossa sintonia</h3>
+        <p>"Com você, até os momentos mais simples viram lembranças que eu quero guardar para o resto da vida."</p>
+      </div>
+    </div>
+    <div class="momento">
+      <div class="foto-moldura"><img src="foto4.jpg" alt="Foto 4"></div>
+      <div class="momento-texto">
+        <h3>🥂 01 de Outubro: Nosso Namoro</h3>
+        <p>"Obrigado por ser meu porto seguro, minha melhor companhia e a pessoa que faz meu coração bater mais forte."</p>
+      </div>
+    </div>
+    <div class="momento">
+      <div class="foto-moldura"><img src="foto5.jpg" alt="Foto 5"></div>
+      <div class="momento-texto">
+        <h3>🎄 Nosso Primeiro Natal</h3>
+        <p>"Meu desejo de Natal é continuar colecionando fotos, risadas e sonhos realizados ao seu lado por muitos e muitos anos."</p>
+      </div>
+    </div>
+  </section>
 
+  <div class="presente-area" id="presente">
+    <div class="section-title">
+      <h2>Tenho um recado para você...</h2>
+    </div>
     <button onclick="mostrarSurpresa()">Abrir meu presente 🎁</button>
     <div id="surpresa">
-      ✨ Vale um jantar especial e muitos abraços hoje! Te amo! ✨
+      ✨ Eu te amo muito, meu amor! Esse é o nosso primeiro Natal de muitos que vêm pela frente ❤️ ✨
     </div>
   </div>
 
+  <footer>Feito com todo o meu amor para você • Feliz Natal 🎄❤️</footer>
+
   <script>
+    const dataInicio = new Date(2026, 3, 4, 0, 0, 0);
+    function atualizarContador() {
+      const agora = new Date();
+      const diff = agora.getTime() - dataInicio.getTime();
+      if (diff > 0) {
+        document.getElementById('dias').innerText = Math.floor(diff / 86400000);
+        document.getElementById('horas').innerText = Math.floor((diff / 3600000) % 24);
+        document.getElementById('minutos').innerText = Math.floor((diff / 60000) % 60);
+        document.getElementById('segundos').innerText = Math.floor((diff / 1000) % 60);
+      }
+    }
+    setInterval(atualizarContador, 1000);
+    atualizarContador();
+
     function mostrarSurpresa() {
       document.getElementById('surpresa').style.display = 'block';
     }
-  </script>
 
+    setInterval(function() {
+      const floco = document.createElement('div');
+      floco.classList.add('snowflake');
+      floco.innerText = '❄';
+      floco.style.left = Math.random() * 100 + 'vw';
+      floco.style.animationDuration = Math.random() * 4 + 4 + 's';
+      floco.style.opacity = Math.random() * 0.7 + 0.3;
+      floco.style.fontSize = Math.random() * 12 + 10 + 'px';
+      document.body.appendChild(floco);
+      setTimeout(() => floco.remove(), 8000);
+    }, 300);
+  </script>
 </body>
 </html>
