@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Natal, Meu Amor! 🎄❤️</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #7a0000, #2b0000);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      width: 100%;
+      background: rgba(25, 0, 0, 0.65);
+      border: 2px solid #d4af37;
+      border-radius: 20px;
+      padding: 35px 25px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      color: #ffd700;
+      text-shadow: 0 2px 10px rgba(255, 215, 0, 0.4);
+      margin-bottom: 10px;
+    }
+
+    .mensagem {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #f8e8c8;
+      margin-bottom: 30px;
+    }
+
+    /* Galeria de Fotos */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .foto-card {
+      background: #fff;
+      padding: 10px 10px 25px 10px;
+      border-radius: 6px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .foto-card:hover {
+      transform: scale(1.05) rotate(0deg) !important;
+    }
+
+    .foto-card:nth-child(odd) { transform: rotate(-2deg); }
+    .foto-card:nth-child(even) { transform: rotate(2deg); }
+
+    .foto-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .legenda {
+      color: #333;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    /* Botão e Surpresa */
+    button {
+      padding: 14px 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: 2px solid #ffd700;
+      border-radius: 30px;
+      background: linear-gradient(45deg, #b8860b, #ffd700);
+      color: #2b0000;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    }
+
+    #surpresa {
+      display: none;
+      margin-top: 25px;
+      padding: 15px;
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px dashed #ffd700;
+      border-radius: 12px;
+      color: #ffd700;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Feliz Natal, Meu Amor!</h1>
+    <p class="mensagem">
+      Neste Natal, o meu maior presente já está aqui: poder compartilhar a vida, os sorrisos e os sonhos ao seu lado. Que o nosso amor brilhe cada vez mais! ❤️🎄
+    </p>
+
+    <!-- GALERIA DE FOTOS -->
+    <div class="galeria">
+      <div class="foto-card">
+        <img src="foto1.jpg" alt="Nossa foto 1">
+        <div class="legenda">Nosso melhor momento ✨</div>
+      </div>
+
+      <div class="foto-card">
+        <img src="foto2.jpg" alt="Nossa foto 2">
+        <div class="legenda">Sempre juntos ❤️</div>
+      </div>
+
+      <div class="foto-card">
+        <img src="foto3.jpg" alt="Nossa foto 3">
+        <div class="legenda">Meu lugar favorito 🎄</div>
+      </div>
+    </div>
+
+    <button onclick="mostrarSurpresa()">Abrir meu presente 🎁</button>
+    <div id="surpresa">
+      ✨ Vale um jantar especial e muitos abraços hoje! Te amo! ✨
+    </div>
+  </div>
+
+  <script>
+    function mostrarSurpresa() {
+      document.getElementById('surpresa').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
